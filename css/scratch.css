@@ -1,0 +1,92 @@
+/* Custom From-Scratch Stylesheet (No Bootstrap) */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Georgia", "Times New Roman", serif;
+  color: #1f2933;
+  background-color: #eef4f2;
+  line-height: 1.65;
+}
+
+.top-bar {
+  background-color: #1b4332;
+  color: #f8fafc;
+  padding: 18px 28px;
+  border-bottom: 4px solid #40916c;
+}
+
+.top-bar h1 {
+  margin: 0 0 8px 0;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  font-size: 2rem;
+  color: #ffffff;
+}
+
+.nav-links a {
+  color: #d8f3dc;
+  text-decoration: none;
+  margin-right: 18px;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  font-size: 0.95rem;
+}
+
+.nav-links a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.content-container {
+  max-width: 920px;
+  margin: 28px auto;
+  padding: 0 20px;
+}
+
+.panel-box {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 24px;
+  color: #1f2933;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+.panel-box h2 {
+  margin-top: 0;
+  color: #1b4332;
+  font-family: "Georgia", serif;
+}
+
+.trail-photo {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin: 14px 0;
+}
+
+.video-wrapper {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 6px;
+  margin-top: 12px;
+}
+
+.video-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.page-footer {
+  text-align: center;
+  padding: 20px;
+  color: #334155;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  font-size: 0.9rem;
+}
