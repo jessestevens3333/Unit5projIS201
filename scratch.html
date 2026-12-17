@@ -3,63 +3,65 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Alpine Trails &amp; Ridge Photography — Scratch Page</title>
+  <title>Hiking &amp; Trails — Scratch Page</title>
   <link rel="stylesheet" href="css/scratch.css" />
 </head>
 <body>
   <div class="top-bar" id="top-bar">
-    <h1>Alpine Trails &amp; Ridge Photography</h1>
+    <h1>Hiking &amp; Trails</h1>
     <div class="nav-links">
-      <a href="index.html">Back to Home</a>
-      <a href="resume.html">Back to Résumé</a>
-      <a href="app.html">Open Web App</a>
-      <a href="#trail-checklist">Jump to Trail Checklist</a>
-      <a href="#tableau-viz">Jump to Interactive Tableau Graph</a>
+      <a href="index.html">Home</a>
+      <a href="resume.html">R&eacute;sum&eacute;</a>
+      <a href="app.html">Word Game</a>
+      <a href="#trail-checklist">Trail List &amp; Video</a>
+      <a href="#tableau-viz">Tableau Graph</a>
     </div>
   </div>
 
   <div class="content-container">
     <div class="panel-box">
-      <h2>Why High-Altitude Ridges Fascinate Me</h2>
+      <h2>How I Got Into Hiking</h2>
       <p>
-        Spending mornings above tree line combines physical endurance with crisp mountain light and shifting weather patterns.
-        This page is built from scratch without Bootstrap to practice custom HTML structure, CSS styling, media embeds, and live data visualization.
+        I didn't start out planning big mountain trips—I grew up hiking with my family and picking up bits and pieces along the way.
+        Later, spending two years in Colorado Springs on my mission really cemented how much I love being out on the trails.
+        Between early mornings, changing weather, and getting out into the foothills and mountains around Colorado Springs,
+        hiking went from just something we did together to something I genuinely look forward to whenever I have free time.
       </p>
       <img
         class="trail-photo"
         src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80"
-        alt="Dramatic mountain peaks and alpine ridge under morning clouds"
+        alt="Mountain peaks and trail ridge"
       />
     </div>
 
     <div class="panel-box" id="trail-checklist">
-      <h2>Top Ridge Objectives &amp; Essential Gear (Nested Lists)</h2>
-      <p>Ordered list of favorite ridge hikes with an unordered list of gear priorities nested inside each item:</p>
+      <h2>Hikes &amp; Stuff I Bring</h2>
+      <p>Just a loose list of trails and what usually ends up in my pack:</p>
       <ol>
         <li>
-          Sunrise Ridge Traverse
+          Colorado Springs &amp; Front Range Day Hikes
           <ul>
-            <li>Headlamp with fresh batteries for pre-dawn start</li>
-            <li>Windproof shell jacket and insulated mid-layer</li>
-            <li>Offline topographic map and 2.5L water capacity</li>
+            <li>Water bottle and some quick snacks</li>
+            <li>Extra layer since mountain weather changes fast</li>
+            <li>Good shoes that are already broken in</li>
           </ul>
         </li>
         <li>
-          Glacier Basin Loop
+          Family &amp; Weekend Trails
           <ul>
-            <li>Trekking poles with snow/mud baskets</li>
-            <li>Electrolyte packets and high-calorie trail snacks</li>
-            <li>First-aid kit and sun protection (sunglasses, SPF)</li>
+            <li>Phone with offline maps or trail info</li>
+            <li>Hat and sunscreen</li>
+            <li>Headlamp if we start early or stay out late</li>
           </ul>
         </li>
       </ol>
 
-      <h3>Field Video Guide</h3>
-      <p>Embedded YouTube video (works when hosted online; replace the video ID in <code>src</code> with any public YouTube video ID if desired):</p>
+      <h3>Colorado Hikes &amp; Trails Video</h3>
+      <p>Here's a YouTube video about hikes and trails in Colorado:</p>
       <div class="video-wrapper">
         <iframe
-          src="https://www.youtube.com/embed/aqz-KE-bpKQ"
-          title="Embedded YouTube Video"
+          src="https://www.youtube.com/embed/Qf9d5x5D64A"
+          title="Colorado Hikes and Trails"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           allowfullscreen
         ></iframe>
@@ -67,16 +69,13 @@
     </div>
 
     <div class="panel-box" id="tableau-viz">
-      <h2>Live Interactive Tableau Visualization</h2>
-      <p>
-        Below is a live embedded Tableau Public visualization. Replace the <code>data-viz-url</code> or iframe <code>src</code>
-        with any Tableau Public workbook URL you want to feature.
-      </p>
+      <h2>Tableau Graph</h2>
+      <p>Interactive Tableau embed below:</p>
       <div class="tableauPlaceholder" style="position: relative; width: 100%; min-height: 520px;">
         <iframe
           src="https://public.tableau.com/views/RegionalSampleWorkbook/Storms?:embed=y&:showVizHome=no&:display_count=yes"
           title="Interactive Tableau Visualization"
-          style="width: 100%; height: 520px; border: 1px solid #cbd5e1; border-radius: 6px;"
+          style="width: 100%; height: 520px; border: 1px solid #cbd5e1;"
           allowfullscreen
         ></iframe>
       </div>
@@ -85,9 +84,91 @@
 
   <div class="page-footer">
     <a href="#top-bar">Top</a> |
-    <a href="index.html">Professional Home</a> |
-    <a href="resume.html">HTML Résumé</a> |
-    <a href="app.html">Interactive Web App</a>
+    <a href="index.html">Home</a> |
+    <a href="resume.html">R&eacute;sum&eacute;</a> |
+    <a href="app.html">Word Game</a>
   </div>
 </body>
 </html>
+```[cite: 33]
+
+### `css/scratch.css`
+
+```css
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #1e293b;
+  background-color: #e6ece8;
+}
+
+.top-bar {
+  background-color: #234234;
+  color: #ffffff;
+  padding: 16px 20px;
+}
+
+.top-bar h1 {
+  margin: 0 0 8px 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #ffffff;
+}
+
+.nav-links a {
+  color: #e2f1e8;
+  margin-right: 14px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.content-container {
+  max-width: 880px;
+  margin: 20px auto;
+  padding: 0 14px;
+}
+
+.panel-box {
+  background-color: #ffffff;
+  border: 1px solid #94a3b8;
+  padding: 18px;
+  margin-bottom: 18px;
+  color: #1e293b;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.panel-box h2 {
+  margin-top: 0;
+  color: #234234;
+}
+
+.trail-photo {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-top: 10px;
+}
+
+.video-wrapper {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.video-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.page-footer {
+  text-align: center;
+  padding: 16px;
+  color: #334155;
+  font-family: Arial, Helvetica, sans-serif;
+}
+```[cite: 31]
